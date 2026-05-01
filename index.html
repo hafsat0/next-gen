@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafsat sani hamza</title>
+
+    <!--Font awesome Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body{
+            margin: 0;
+            font-family: 'segeo UI',sans-serif;
+            background: #f5f6fa;
+        }
+
+        /*HEADER*/
+        header{
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: white;
+        }
+
+        .logo{
+            font-weight: bold;
+            font-size: 22px;
+            letter-spacing: 2px;
+        }
+
+        nav a{
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+        }
+
+        .talk-btn{
+            background: linear-gradient(to right,#6a0dad,#9b59b6);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        /*HERO*/
+        .hero{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px;
+        }
+
+        /*TEXT SIDE*/
+        .hero-text{
+            max-width: 50%;
+        }
+
+        .hero-text h1{
+            font-size: 32px;
+            margin: 10px 0;
+            color: #444;
+        }
+
+        .hero-text h2{
+            font-size: 55px;
+            margin: 10px 0;
+        }
+
+        .hero-text span{
+            color: #8e44ad;
+        }
+
+        .hero-text p{
+            color:#666;
+            line-height: 1.6;
+        }
+
+        /*BUTTONS*/
+        .buttons {
+            margin-top: 25px;
+        }
+
+        .btn-dark{
+            background: #2f3640;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-right: 10px;
+        }
+
+        .btn-outline{
+            border: 2px solid #8e44ad;
+            color: #8e44ad;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        /*SOCIAL ICONS*/
+        .social{
+            margin: 25px;
+        }
+
+        .social a{
+            display: inline-block;
+            margin-right: 10px;
+            font-size: 18px;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            text-align: center;
+            border-radius: 50%;
+            color: white;
+        }
+
+        /*Individual colors*/
+        .facebook {background: color #1877f2;}
+        .instagram{background: #e1306c;}
+        .whatsapp{background: #25d366;}
+
+        /*IMAGE*/
+        .hero img{
+            width: 380px;
+        }
+
+        /*MOBILE*/
+        @media(max-width: 768px) {
+            .hero{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text{
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--HEADER-->
+    <header>
+        <div class="logo">TECHASSIST</div>
+
+        <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Portfolio</a>
+    <a href="#">Contact</a>
+    <a href="#">Social</a>            
+        </nav>
+
+        <a href="#" class="talk-btn">Let's Talk </a>
+    </header>
+
+    <!--HERO SECTION-->
+    <section class="hero">
+        <!--TEXT-->
+        <div class="hero-text">
+            <h1>Hi, I'm Hafsat sani hamza!</h1>
+
+            <h2>
+                TECH <span>SPECIALIST</span>
+            </h2>
+
+            <P>
+                I'm a computer engineering student at ahmadu bello university, zaria with a passion for assisting students and individuals with a variety of tech tasks. I provide reliable and efficient tech support to make life simpler.
+            </P>
+
+            <div class="buttons">
+                <a href="#" class="btn-dark">My services</a>
+                <a href=""
+                class="btn-outline">Hire Me</a>
+            </div>
+            <!--SOCIAL ICONS-->
+            <div class="social">
+                <a href="https://facebook.com"
+                class="facebook"><i class="fab fa"-facebook-f></i></a>
+                <a href="https//instagram.com"
+                class="instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/2349135812145" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <!--IMAGE-->
+        <div>
+            <img src="download.jpg.jpeg" alt="hafsat image">
+        </div>
+
+    </section>
+    
+</body>
+</html>

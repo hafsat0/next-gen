@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background: #0f172a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container{
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 300px;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            background: #2563eb;
+            color: white;
+            border: none;
+        }
+
+        a{
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Create account</h2>
+
+        <input type="text" id="username" placeholder="username">
+        
+        <input type="password" id="password" placeholder="password">
+        
+        <button onclick="signup()">sign up</button>
+
+        <a href="log in.html">Already have an account? Login</a>
+
+    </div>
+
+    <script>
+        function signup(){
+
+            let user=document.getElementById("username").value;
+            let pass=document.getElementById("password").value;
+
+            localStorage.setItem("username",user);
+            localStorage.setItem("password",pass);
+
+            alert("Acoount created");
+
+            window.location.href="login.html";
+        }
+    </script>
+    
+</body>
+</html>
